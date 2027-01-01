@@ -2,6 +2,8 @@ A straight Windows port (VST3) of [Tranilaudio´s H3500 Plugin](https://github.c
 
 Based on the legendary H3000/H3500 from Eventide.
 
+Find the VST3 plugin in the VST3 folder [here](https://github.com/Dinobox-1/H3500-VST/tree/main/VST3).
+
 **You need Rom files**
 
 Click **ROM folder…** at the top of the window and choose the folder with your files:
