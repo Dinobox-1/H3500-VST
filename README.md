@@ -1,4 +1,4 @@
-A straight Windows port (VST3) of port of [Tranilaudio´s H3500 Plugin](https://github.com/Tranilaudio/H3500_plugin).
+A straight Windows port (VST3) of [Tranilaudio´s H3500 Plugin](https://github.com/Tranilaudio/H3500_plugin).
 
 Based on the legendary H3000/H3500 from Eventide.
 
