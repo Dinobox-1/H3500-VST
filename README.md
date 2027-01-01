@@ -4,7 +4,7 @@ Based on the legendary H3000/H3500 from Eventide.
 
 **You need Rom files**
 
-2. Click **ROM folder…** at the top of the window and choose the folder with your files:
+Click **ROM folder…** at the top of the window and choose the folder with your files:
    - the operating system ROM (OPSYS 2.17, ROM1, U53),
    - effect ROM 5
    - effect ROMs U251 (ROM4), U252 (ROM2), U253 (ROM3),
